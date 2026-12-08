@@ -4,21 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rithvik Mahankali</title>
-<meta name="claude:search" content="A one-page personal portfolio for a computer science student who builds AI products. It shows a drawn diagram of a production voice-agent pipeline, work experience, six projects, skills and education. Clean white page with serif type and red and blue accents, like a scientific plate or a résumé site.">
+<meta name="claude:search" content="A one-page personal portfolio for a computer science student who builds AI products. It lists work experience, six projects, skills and education. Plain white page with serif headings and a link to the PDF resume, like a minimal resume site.">
 <meta name="description" content="CS student at VIT Vellore who builds AI products end to end.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, precise, confident; an engineer's portfolio, not a sales page
-   IDEA: a scientific plate: the main work drawn as a labelled figure
-   PICTURE: the StaffMatic voice-agent pipeline, with leader-line callouts
-   COLOUR and TYPE: white, ink, carmine + prussian; Literata titles, Inter text
-   LAYOUT: name and intro, full-width figure, then ruled sections */
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e7e9ee);--mute:light-dark(#5b606b,#9aa0ab);
-  --line:light-dark(#e4e6ea,#262b34);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#6fb2ee);
-  --panel:light-dark(#f6f7f9,#151a21)}
+  --bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e7e9ee);--mute:light-dark(#5b606b,#9aa0ab);--line:light-dark(#e4e6ea,#262b34);--blue:light-dark(#0b4f8a,#6fb2ee);
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
@@ -32,38 +25,30 @@ header.top nav a{color:var(--ink);text-decoration:none;padding:10px 0}
 header.top nav a:hover{color:var(--blue)}
 .hero{padding:clamp(40px,7vw,88px) 0 28px}
 h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;letter-spacing:-.015em;max-width:18ch}
-.lead{font-size:18px;color:var(--mute);max-width:62ch;margin:20px 0 0}
+h1{font-size:clamp(32px,4.6vw,44px);line-height:1.05;letter-spacing:-.015em;max-width:18ch}
+.role{font-size:17px;color:var(--ink);margin:10px 0 0;font-weight:500}.lead{font-size:17px;color:var(--mute);max-width:62ch;margin:20px 0 0}
 .lead strong{color:var(--ink);font-weight:500}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500}
 .btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn:hover{border-color:var(--blue)}
-.plate{margin:28px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 20px 16px}
-.plate svg{display:block;width:100%;height:auto}
-.plate figcaption{font-size:14px;color:var(--mute);margin-top:10px;max-width:70ch}
-.plate figcaption b{color:var(--ink);font-weight:600}
-svg text{font-family:Inter,system-ui,sans-serif;fill:var(--ink)}
-svg .m{fill:var(--mute)}
 section{padding:56px 0 8px}
-h2{font-size:32px;line-height:1.1;margin-bottom:24px}
+h2{font-size:26px;line-height:1.1;margin-bottom:24px}
 .row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
 .when{color:var(--mute);font-size:15px;white-space:nowrap}
 h3{font-size:20px;line-height:1.25}
 .org{color:var(--mute);font-size:15px;margin-top:2px}
-ul{margin:10px 0 0;padding-left:18px}li{margin-bottom:6px}li::marker{color:var(--red)}
+ul{margin:10px 0 0;padding-left:18px}li{margin-bottom:6px}li::marker{color:var(--mute)}
 .proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
 .p{padding:22px 0;border-top:1px solid var(--line)}
 .p p{margin:8px 0 0}
-.stack{font-size:14px;color:var(--blue);margin-top:4px}
-.fact{color:var(--red);font-weight:600}
+.stack{font-size:14px;color:var(--mute);margin-top:4px}
+.fact{color:var(--ink);font-weight:500}
 dl{display:grid;grid-template-columns:200px minmax(0,1fr);margin:0}
 dt,dd{padding:14px 0;border-top:1px solid var(--line);margin:0}
 dt{color:var(--mute)}
 footer{margin-top:64px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:720px){.proj{grid-template-columns:minmax(0,1fr)}.row,dl{grid-template-columns:minmax(0,1fr)}dd{border-top:0;padding-top:0}.row{gap:4px}}
-@media(max-width:560px){.plate .wide{display:none}.plate .narrow{display:block!important}}
-@media(prefers-reduced-motion:no-preference){.flow{stroke-dasharray:6 6;animation:f 1.2s linear infinite}@keyframes f{to{stroke-dashoffset:-12}}}
 </style>
 </head>
 <body>
@@ -74,51 +59,15 @@ footer{margin-top:64px;padding:28px 0 48px;border-top:1px solid var(--line);colo
   </header>
 
   <div class="hero">
-    <h1>I build AI products end to end, and ship them.</h1>
-    <p class="lead">CS student at <strong>VIT Vellore</strong>. At StaffMatic I built AI features in production and shipped a <strong>low-cost, low-latency voice agent</strong>. Picked as <strong>1 of 1,000 builders</strong> at the OpenAI × Outskill AI Builders Hackathon, scoring 77/80. Looking for an AI or software internship, starting now.</p>
+    <h1>Mahankali Sai Rithvik</h1>
+    <p class="role">AI and full-stack developer · CS student at VIT Vellore</p>
+    <p class="lead">I build AI features end to end. At StaffMatic I shipped a low-cost, low-latency voice agent to production. I was also selected as 1 of 1,000 builders at the OpenAI × Outskill AI Builders Hackathon (77/80). Looking for an AI or software internship, starting now.</p>
     <div class="cta">
-      <a class="btn pri" href="mailto:rikkumahan07@gmail.com">Email me</a>
+      <a class="btn pri" href="resume.pdf">Resume (PDF)</a>
+      <a class="btn" href="mailto:rikkumahan07@gmail.com">Email</a>
       <a class="btn" href="https://github.com/rikkumahan">GitHub</a>
       <a class="btn" href="https://linkedin.com/in/rithvik-mahankali-465354320">LinkedIn</a>
     </div>
-
-    <figure class="plate">
-      <svg class="wide" viewBox="0 0 960 230" role="img" aria-label="Voice agent pipeline: a phone call goes to speech-to-text, then an LLM agent, then text-to-speech, and back to the caller. Speech models run self-hosted on a CPU-only server.">
-        <defs>
-          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker>
-          <g id="box"><rect width="170" height="64" rx="8" fill="var(--bg)" stroke="var(--line)" stroke-width="1.5"/></g>
-        </defs>
-        <rect x="320" y="58" width="560" height="120" rx="12" fill="none" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="4 4"/>
-        <text x="336" y="196" class="m" font-size="13">Self-hosted on one CPU-only server · no GPU</text>
-        <g transform="translate(40,86)"><use href="#box"/><text x="85" y="28" text-anchor="middle" font-size="15" font-weight="600">Caller</text><text x="85" y="47" text-anchor="middle" class="m" font-size="12">phone call</text></g>
-        <g transform="translate(340,86)"><use href="#box"/><text x="85" y="28" text-anchor="middle" font-size="15" font-weight="600">Speech to text</text><text x="85" y="47" text-anchor="middle" class="m" font-size="12">streaming</text></g>
-        <g transform="translate(520,86)"><use href="#box"/><text x="85" y="28" text-anchor="middle" font-size="15" font-weight="600">LLM agent</text><text x="85" y="47" text-anchor="middle" class="m" font-size="12">recruiting script</text></g>
-        <g transform="translate(700,86)"><use href="#box"/><text x="85" y="28" text-anchor="middle" font-size="15" font-weight="600">Text to speech</text><text x="85" y="47" text-anchor="middle" class="m" font-size="12">streaming</text></g>
-        <path class="flow" d="M210 110H336" stroke="var(--blue)" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-        <path class="flow" d="M510 118H516" stroke="var(--blue)" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-        <path class="flow" d="M690 118H696" stroke="var(--blue)" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-        <path class="flow" d="M785 150V214H125V154" stroke="var(--blue)" stroke-width="2" fill="none" marker-end="url(#ar)"/>
-        <text x="225" y="100" class="m" font-size="12">audio in</text>
-        <text x="140" y="206" class="m" font-size="12">reply audio</text>
-        <path d="M605 86V36H640" stroke="var(--red)" stroke-width="1" fill="none"/><circle cx="605" cy="86" r="3" fill="var(--red)"/>
-        <text x="646" y="40" font-size="13" font-weight="600">Low latency, same call quality</text>
-        <path d="M425 86V30H390" stroke="var(--red)" stroke-width="1" fill="none"/><circle cx="425" cy="86" r="3" fill="var(--red)"/>
-        <text x="384" y="34" font-size="13" font-weight="600" text-anchor="end">Lower cost: no paid speech API</text>
-      </svg>
-      <svg class="narrow" style="display:none" viewBox="0 0 320 300" role="img" aria-label="Voice agent pipeline: caller, speech to text, LLM agent, text to speech, back to caller, on a CPU-only server.">
-        <g font-size="14" font-weight="600">
-          <rect x="70" y="8" width="180" height="44" rx="8" fill="var(--bg)" stroke="var(--line)"/><text x="160" y="35" text-anchor="middle">Caller</text>
-          <rect x="50" y="86" width="220" height="190" rx="12" fill="none" stroke="var(--red)" stroke-dasharray="4 4"/>
-          <rect x="70" y="100" width="180" height="44" rx="8" fill="var(--bg)" stroke="var(--line)"/><text x="160" y="127" text-anchor="middle">Speech to text</text>
-          <rect x="70" y="160" width="180" height="44" rx="8" fill="var(--bg)" stroke="var(--line)"/><text x="160" y="187" text-anchor="middle">LLM agent</text>
-          <rect x="70" y="220" width="180" height="44" rx="8" fill="var(--bg)" stroke="var(--line)"/><text x="160" y="247" text-anchor="middle">Text to speech</text>
-        </g>
-        <path d="M160 52V96M160 144V156M160 204V216" stroke="var(--blue)" stroke-width="2"/>
-        <path d="M250 242H296V30H254" stroke="var(--blue)" stroke-width="2" fill="none"/>
-        <text x="58" y="292" class="m" font-size="12">CPU-only server · no GPU</text>
-      </svg>
-      <figcaption><b>Featured: StaffMatic voice agent.</b> An end-to-end calling agent now in production. I cut its cost by self-hosting the speech models on a CPU-only server, keeping latency low with no drop in call quality.</figcaption>
-    </figure>
   </div>
 
   <section id="work">
